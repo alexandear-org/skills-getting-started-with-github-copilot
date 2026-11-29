@@ -1,6 +1,6 @@
 # Getting Started with GitHub Copilot
 
-_Get started using GitHub Copilot in less than an hour._
+_Get started using GitHub Copilot in less than an hour._ 
 
 ## Welcome
 
